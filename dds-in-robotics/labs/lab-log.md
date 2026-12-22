@@ -1,0 +1,20 @@
+# Experiment log
+- Chapter / hypothesis:
+- Date / OS / ROS distro:
+- RMW / DDS version:
+- Process topology / network:
+- Type / payload / rate / QoS:
+- Security identity / policy version (no secrets):
+- Changed variable:
+- Predicted behavior:
+- Actual observations:
+- Evidence file (private):
+- Measured quantities / units / repetition:
+- Failure or uncertainty:
+- Conclusion / next test:
+- Cleanup / restored baseline:
+- Run ID / tester / git commit / book page:
+- Status (PASS, FAIL, BLOCKED, RETEST):
+- Exact reproduction steps and sanitized error:
+- Fix needed (book, script, setup or policy) / owner:
+- Fix commit and retest date / outcome / remaining limitations:

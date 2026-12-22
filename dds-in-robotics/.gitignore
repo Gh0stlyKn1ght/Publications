@@ -1,0 +1,11 @@
+__pycache__/
+*.csv
+*.log
+*.pcap*
+*.pem
+*.key
+*.p12
+*.p7s
+keystore/
+private/
+.venv/
